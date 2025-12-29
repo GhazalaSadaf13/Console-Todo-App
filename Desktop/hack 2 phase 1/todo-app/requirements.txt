@@ -1,0 +1,4 @@
+# Phase I - Todo CLI Application
+# Python 3.11+ only
+
+pytest>=7.0.0
